@@ -1,0 +1,30 @@
+
+# Python virtual environment
+venv/
+
+# Private project datasets
+data/
+
+# Power BI file may contain embedded data
+*.pbix
+
+# Power BI dashboard - keep local
+powerbi/*.pbix
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Secrets and credentials
+.env
+.env.*
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+
+# Empty or unused project folders
+excel/
+presentation/
