@@ -4,8 +4,68 @@ import streamlit as st
 st.set_page_config(
     page_title="Ask Zippto",
     page_icon="🌙",
-    layout="centered"
+    layout="wide"
 )
+
+# st.title("🌙 Ask Zippto")
+# st.subheader("AI Data Assistant")
+# st.caption("Ask questions about Zippto Night Owl's business performance.")
+
+# st.divider()
+
+st.header("📊 Zippto Night Owl Dashboard")
+st.caption("Verified business results | Launch period: 28 Sep – 23 Nov 2026")
+
+# Main business KPIs
+col1, col2, col3, col4 = st.columns(4)
+
+col1.metric("Night Contribution / Order", "₹ -22.78")
+col2.metric("Day Contribution / Order", "₹ 97.17")
+col3.metric("Night Store Overhead", "₹ 20.98 L")
+col4.metric("Night Repeat Rate", "85.72%")
+
+st.divider()
+
+st.subheader("🌙 Night vs Day Profitability")
+
+profit_col1, profit_col2 = st.columns(2)
+
+with profit_col1:
+    st.metric("Night", "₹ -22.78", help="Contribution per delivered order")
+
+with profit_col2:
+    st.metric("Day", "₹ 97.17", help="Contribution per delivered order")
+
+st.bar_chart({
+    "Contribution per delivered order (₹)": {
+        "Night": -22.78,
+        "Day": 97.17
+    }
+})
+
+st.subheader("🏙️ City-wise Night Contribution")
+
+st.bar_chart({
+    "Contribution per delivered order (₹)": {
+        "Hyderabad": -53.96,
+        "Gurugram": -52.41,
+        "Mumbai": -10.43,
+        "Bengaluru": -2.68
+    }
+})
+
+st.divider()
+
+st.subheader("🧪 Free Delivery Experiment")
+
+exp1, exp2, exp3 = st.columns(3)
+
+exp1.metric("Night Order Frequency Lift", "+14.79%")
+exp2.metric("Contribution / Customer Difference", "₹ -7.77")
+exp3.metric("Statistical Significance", "p = 0.01258")
+
+
+st.divider()
 
 st.title("🌙 Ask Zippto")
 st.subheader("AI Data Assistant")
@@ -195,6 +255,18 @@ Additional experiment interpretation rules:
 - Overall conclusion: order frequency increased, but contribution
   per assigned customer significantly decreased.
 - Do not say free delivery improved overall business performance.
+
+- Never guess why two analysis results differ.
+- Always compare their time periods, order counts,
+  and fixed-cost allocations before explaining differences.
+- Full-period Python: 113 days, ₹41,58,400
+  night store overhead, contribution/order -₹93.01.
+- Launch-period SQL: 57 nights, ₹20,97,600
+  night store overhead, contribution/order -₹22.78.
+- Explain that the difference is primarily due to
+  the longer fixed-cost allocation period.
+- Do not invent market-context or assumption differences.
+
 If the user asks for a recommendation, explain the evidence and its limitations.
 """
 
