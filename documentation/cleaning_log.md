@@ -15,12 +15,12 @@ Raw data files:
 
 ## 2. Orders Data Before and After Cleaning
 
-| Description | Rows |
-|---|---:|
-| Raw orders | 340249 |
-| Duplicate rows removed | 3702 |
-| Test orders removed | 900 |
-| Final cleaned orders | 335647 |
+| Description            | Rows   |
+|------------------------|--------|
+| Raw orders             | 340249 |
+| Duplicate rows removed | 3702   |
+| Test orders removed    | 900    |
+| Final cleaned orders   | 335647 |
 
 ## 3. Data Quality Issues Identified
 
@@ -62,12 +62,12 @@ Raw data files:
 
 Final cleaned status counts:
 
-| Status | Rows |
-|---|---:|
+| Status    | Rows   |
+|-----------|--------|
 | DELIVERED | 316981 |
-| REFUNDED | 10005 |
-| CANCELLED | 8661 |
-| Total | 335647 |
+| REFUNDED  | 10005  |
+| CANCELLED | 8661   |
+| Total     | 335647 |
 
 ## 4. Final Validation
 

@@ -6,20 +6,20 @@ The objective is to evaluate whether Zippto's late-night grocery operations gene
 
 ## 2. Financial Assumptions
 
-| Cost Component | Assumption |
-|---|---:|
-| Gross margin on goods | 22% |
-| Packaging cost per order | Rs. 7 |
-| Night store cost per store per night | Rs. 2300 |
+| Cost Component                       | Assumption |
+|--------------------------------------|------------|
+| Gross margin on goods                | 22%        |
+| Packaging cost per order             | Rs. 7      |
+| Night store cost per store per night | Rs. 2300   |
 
 Rider cost varies by delivery hour:
 
-| Hour | Rider Cost |
-|---|---:|
-| 00–03 | Rs. 58 |
-| 04–05 | Rs. 42 |
-| 06–21 | Rs. 34 |
-| 22–23 | Rs. 42 |
+| Hour  | Rider Cost |
+|-------|------------|
+| 00–03 | Rs. 58     |
+| 04–05 | Rs. 42     |
+| 06–21 | Rs. 34     |
+| 22–23 | Rs. 42     |
 
 ## 3. Financial Formulas
 
@@ -53,24 +53,24 @@ This includes store-night combinations with zero orders.
 
 ## 5. Night versus Non-Night Economics
 
-| Metric | Night | Non-Night |
-|---|---:|---:|
-| Delivered Orders | 29343 | 287638 |
-| Net Revenue | Rs. 3336581.57 | Rs. 40020959.42 |
-| Rider Cost | Rs. 1701894 | Included in contribution |
-| Packaging Cost | Rs. 205401 | Included in contribution |
-| Night Store Overhead | Rs. 4158400 | Rs. 0 |
-| Total Contribution | -Rs. 2729113.43 | Rs. 27994417.42 |
-| Contribution per Order | -Rs. 93.01 | Rs. 97.33 |
+| Metric                 | Night           | Non-Night                |
+|------------------------|-----------------|--------------------------|
+| Delivered Orders       | 29343 | 287638  |
+| Net Revenue            | Rs. 3336581.57  | Rs. 40020959.42          |
+| Rider Cost             | Rs. 1701894     | Included in contribution |
+| Packaging Cost         | Rs. 205401      | Included in contribution |
+| Night Store Overhead   | Rs. 4158400     | Rs. 0                    |
+| Total Contribution     | -Rs. 2729113.43 | Rs. 27994417.42          |
+| Contribution per Order | -Rs. 93.01      | Rs. 97.33                |
 
 ## 6. City-Level Night Profitability
 
-| City | Night Contribution per Order |
-|---|---:|
-| Bengaluru | -Rs. 53.84 |
-| Gurugram | -Rs. 150.75 |
-| Hyderabad | -Rs. 155.76 |
-| Mumbai | -Rs. 67.85 |
+| City      | Night Contribution per Order |
+|-----------|------------------------------|
+| Bengaluru | -Rs. 53.84                   |
+| Gurugram  | -Rs. 150.75                  |
+| Hyderabad | -Rs. 155.76                  |
+| Mumbai    | -Rs. 67.85                   |
 
 Hyderabad and Gurugram show particularly weak night economics under the broader fully-loaded cost allocation.
 

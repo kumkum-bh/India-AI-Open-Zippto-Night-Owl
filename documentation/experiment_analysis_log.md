@@ -13,12 +13,12 @@ The assignment was randomized on 28 September 2026.
 
 ## 2. Experiment Dataset
 
-| Metric | Value |
-|---|---:|
-| Total assigned customers | 42,000 |
-| Control customers | 20,902 |
-| Free-delivery customers | 21,098 |
-| Assignment date | 28 September 2026 |
+| Metric                          | Value                           |
+|---------------------------------|---------------------------------|
+| Total assigned customers        | 42,000                          |
+| Control customers               | 20,902                          |
+| Free-delivery customers         | 21,098                          |
+| Assignment date                 | 28 September 2026               |
 | Post-assignment analysis period | 29 September – 23 November 2026 |
 
 The assignment-day orders were excluded because the exact assignment time was unavailable.
@@ -27,11 +27,11 @@ The assignment-day orders were excluded because the exact assignment time was un
 
 The customer assignment was distributed across two nearly equal groups.
 
-| Group | Assigned customers | Share |
-|---|---:|---:|
-| Control | 20,902 | 49.77% |
-| Free delivery | 21,098 | 50.23% |
-| Total | 42,000 | 100% |
+| Group         | Assigned customers | Share  |
+|---------------|--------------------|--------|
+| Control       | 20,902             | 49.77% |
+| Free delivery | 21,098             | 50.23% |
+| Total         | 42,000             | 100%   |
 
 The group sizes are close to a 50:50 split.
 

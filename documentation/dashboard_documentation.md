@@ -18,18 +18,18 @@ Compares day and night contribution margins, city-level night profitability, wee
 
 ## 3. Key Performance Indicators
 
-| KPI | Business Purpose |
-|---|---|
-| Delivered Orders | Measures completed order volume |
-| Total GMV | Measures delivered order value |
-| AOV | Measures average order value |
-| Net Revenue | Revenue after discounts |
-| Rider Cost | Tracks rider expenses |
-| Packaging Cost | Tracks packaging expenses |
-| Total Contribution | Contribution after included costs |
+| KPI                    | Business Purpose                         |
+|------------------------|------------------------------------------|
+| Delivered Orders       | Measures completed order volume          |
+| Total GMV              | Measures delivered order value           |
+| AOV                    | Measures average order value             |
+| Net Revenue            | Revenue after discounts                  |
+| Rider Cost             | Tracks rider expenses                    |
+| Packaging Cost         | Tracks packaging expenses                |
+| Total Contribution     | Contribution after included costs        |
 | Contribution per Order | Average contribution per delivered order |
-| On-Time Delivery % | Measures delivery reliability |
-| Night Repeat Rate | Measures repeat night customers |
+| On-Time Delivery %     | Measures delivery reliability            |
+| Night Repeat Rate      | Measures repeat night customers          |
 
 ## 4. Financial Calculation Logic
 
